@@ -1,0 +1,17 @@
+{
+  "name": "fnt-vn-admin-divisions-2tier-db",
+  "displayName": "Chuẩn hóa CSDL địa giới hành chính Việt Nam 2 cấp (Tỉnh - Xã/Phường mới)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-vn-admin-divisions-2tier-db",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn hóa CSDL địa giới hành chính Việt Nam 2 cấp (Tỉnh - Xã/Phường mới) - Thiết kế lược đồ cơ sở dữ liệu địa giới hành chính Việt Nam theo mô hình 2 cấp | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-vn-admin-divisions-2tier-db cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-vn-admin-divisions-2tier-db"
+  ]
+}
